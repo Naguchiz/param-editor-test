@@ -1,0 +1,27 @@
+.app {
+  padding: 24px;
+  max-width: 520px;
+  display: grid;
+  gap: 16px;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.primary-button {
+  align-self: flex-start;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  background: #1f2937;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.primary-button:hover {
+  background: #111827;
+}
